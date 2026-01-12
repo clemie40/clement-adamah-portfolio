@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clement Adamah | Cybersecurity Engineer</title>
+  <style>
+    /* ---------- GENERAL ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      background-color: #0b0c10;
+      color: #c5c6c7;
+      line-height: 1.6;
+    }
+
+    /* ---------- HEADER / HERO ---------- */
+    header {
+      background: linear-gradient(to right, #0b0c10, #1f2833);
+      color: #66fcf1;
+      padding: 100px 20px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 400px;
+      height: 400px;
+      background: rgba(102, 252, 241, 0.1);
+      border-radius: 50%;
+      filter: blur(100px);
+      z-index: 0;
+    }
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #45a29e;
+      margin-bottom: 20px;
+      z-index: 2;
+      position: relative;
+    }
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 2;
+    }
+    header p {
+      color: #45a29e;
+      font-size: 1.2em;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ---------- NAV ---------- */
+    nav {
+      background: #1f2833;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid #45a29e;
+    }
+    nav a {
+      color: #66fcf1;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #45a29e;
+    }
+
+    /* ---------- SECTION STRUCTURE ---------- */
+    section {
+      padding: 60px 30px;
+      max-width: 1100px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    h2 {
+      color: #66fcf1;
+      border-bottom: 2px solid #45a29e;
+      display: inline-block;
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+    }
+    ul {
+      list-style: disc;
+      margin-left: 25px;
+    }
+    .experience-item {
+      margin-bottom: 30px;
+    }
+
+    /* ---------- PROJECTS SECTION ---------- */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .project-card {
+      background-color: #1f2833;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(69, 162, 158, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 20px rgba(102, 252, 241, 0.5);
+    }
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .project-content {
+      padding: 20px;
+    }
+    .project-content h3 {
+      color: #66fcf1;
+      margin-bottom: 10px;
+    }
+    .project-content p {
+      font-size: 0.95em;
+      margin-bottom: 15px;
+    }
+    .project-links a {
+      color: #66fcf1;
+      text-decoration: none;
+      border: 1px solid #45a29e;
+      padding: 6px 10px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .project-links a:hover {
+      background-color: #45a29e;
+      color: #0b0c10;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      text-align: center;
+      background-color: #1f2833;
+      padding: 25px;
+      color: #c5c6c7;
+      border-top: 1px solid #45a29e;
+    }
+    footer a {
+      color: #66fcf1;
+      text-decoration: none;
+    }
+
+    /* ---------- MEDIA QUERY ---------- */
+    @media (max-width: 768px) {
+      header {
+        padding: 80px 15px 60px;
+      }
+      header h1 {
+        font-size: 2.2em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://via.placeholder.com/150" alt="Clement Adamah Photo" />
+    <h1>Clement Adamah</h1>
+    <p>Cybersecurity Engineer | Network & Security Specialist</p>
+    <p>
+      <a href="mailto:cadamah32@gmail.com" style="color:#66fcf1;">cadamah32@gmail.com</a> | 
+      <span style="color:#45a29e;">(774) 213 1300</span>
+    </p>
+  </header>
+
+  <nav>
+    <a href="#summary">Summary</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+  </nav>
+
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p>
+      Versatile and security-focused Cybersecurity Engineer with 9+ years of experience protecting enterprise and
+      critical infrastructure systems. Skilled in Palo Alto, FortiGate, and Cisco ASA firewalls, VPNs (IPSec, SSL, ZTNA),
+      and MFA integration. Adept at vulnerability assessments, SIEM analysis, and incident response. Strong knowledge of
+      BGP, OSPF, EIGRP and regulatory frameworks like NIST, ISO 27001 & NERC CIP.
+    </p>
+  </section>
+
+  <section id="certifications">
+    <h2>Technical Certifications</h2>
+    <ul>
+      <li>CISM — Certified Information Security Manager</li>
+      <li>SCOR — Cisco Security Core Technologies</li>
+      <li>CCNA — Cisco Certified Network Associate (Routing & Switching)</li>
+      <li>PCCSA — Palo Alto Networks Certified Cybersecurity Associate</li>
+      <li>AWS-CDA — AWS Certified Developer – Associate</li>
+      <li>PCVE — Polycom Certified Video/VoIP Engineer</li>
+      <li>Security+ — CompTIA Security+</li>
+      <li>ITIL4 — Information Technology Infrastructure Library</li>
+      <li>MCSE — Microsoft Certified Systems Engineer</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <p><strong>Security Tools:</strong> SIEM (Splunk, QRadar), IDS/IPS, Firewalls, Threat Intelligence, Risk Assessment</p>
+    <p><strong>Firewalls:</strong> Cisco ASA, FortiGate, Palo Alto – App-ID, VPN, ZTNA, RADIUS, TACACS+</p>
+    <p><strong>Networking:</strong> Cisco Routers/Switches (2k–9k), BGP, OSPF, EIGRP, VLAN, ACLs, NAT</p>
+    <p><strong>EDR & SIEM Tools:</strong> Sentinel One, Darktrace, FortiClient, Baracuda, Cyflare</p>
+    <p><strong>Monitoring Tools:</strong> SolarWinds, Icinga, PRTG, Science Logic, Splunk</p>
+  </section>
+
+  <section id="experience">
+    <h2>Professional Experience</h2>
+    <div class="experience-item">
+      <h3>Cybersecurity Engineer – Alpha Generation (05/2022 – Present)</h3>
+      <ul>
+        <li>Conducted vulnerability assessments and penetration testing across IT & OT systems.</li>
+        <li>Configured and optimized FortiGate firewalls and Zero Trust Network Access solutions.</li>
+        <li>Monitored SIEM for anomalies, led incident response, and enforced NIST compliance.</li>
+      </ul>
+    </div>
+
+    <div class="experience-item">
+      <h3>Sr. Network & Security Engineer – Poly (01/2018 – 05/2022)</h3>
+      <ul>
+        <li>Designed extensive LAN/WAN infrastructure with redundant routing and firewalls.</li>
+        <li>Configured Palo Alto GlobalProtect VPN, App-ID, and traffic compliance rules.</li>
+        <li>Chaired network change management and authored security documentation (NIST SP 800-18).</li>
+      </ul>
+    </div>
+
+    <div class="experience-item">
+      <h3>Network Support Engineer – Dell Medical Centers (10/2015 – 12/2017)</h3>
+      <ul>
+        <li>Provided advanced support for Cisco and wireless infrastructure.</li>
+        <li>Monitored networks using SolarWinds and NetQoS to ensure SLA adherence.</li>
+      </ul>
+    </div>
+
+    <div class="experience-item">
+      <h3>Network Engineer – Abgent Inc (09/2013 – 09/2015)</h3>
+      <ul>
+        <li>Supported configuration, patching, and performance in LAN/WAN environments.</li>
+        <li>Maintained security controls and compliance across critical systems.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ---------- PROJECTS SECTION ---------- -->
+  <section id="projects">
+    <h2>Highlighted Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200?text=SIEM+Lab" alt="SIEM Project" />
+        <div class="project-content">
+          <h3>Cyber Defense SIEM Lab</h3>
+          <p>Built a full-scale SIEM environment using Splunk and FortiAnalyzer to detect simulated network intrusions and log anomalies in real time.</p>
+          <div class="project-links">
+            <a href="#">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200?text=ZTNA+Project" alt="ZTNA Lab" />
+        <div class="project-content">
+          <h3>Zero Trust Network Access Design</h3>
+          <p>Deployed ZTNA with FortiGate and Okta MFA integration to secure remote access for operational technology environments.</p>
+          <div class="project-links">
+            <a href="#">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200?text=Firewall+Automation" alt="Firewall Automation" />
+        <div class="project-content">
+          <h3>Firewall Policy Automation</h3>
+          <p>Developed an automated Python-based solution to audit and export firewall policy configs across multi-vendor devices for compliance reporting.</p>
+          <div class="project-links">
+            <a href="#">View GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>Bachelor of Science in Computer Science</strong> — Great Bay University</p>
+  </section>
+
+  <footer>
+    <p>© 2024 Clement Adamah | Built with ❤️ for cybersecurity excellence</p>
+    <p><a href="mailto:cadamah32@gmail.com">Contact Me</a></p>
+  </footer>
+
+  <script>
+    // Animate sections on scroll
+    const sections = document.querySelectorAll("section");
+    const revealSections = () => {
+      sections.forEach(sec => {
+        const pos = sec.getBoundingClientRect().top;
+        if (pos < window.innerHeight - 100) sec.classList.add("visible");
+      });
+    };
+    window.addEventListener("scroll", revealSections);
+    revealSections();
+  </script>
+</body>
+</html>
